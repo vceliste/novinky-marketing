@@ -1,17 +1,17 @@
 {
- "last_run": "2026-12-20T20:15:36.358774+00:00",
+ "last_run": "2026-12-20T23:43:09.780713+00:00",
  "source_report": [
   {
    "name": "MediaGuru",
    "feed": "https://www.mediaguru.cz/rss/",
    "status": "ok",
-   "new": 2
+   "new": 0
   },
   {
    "name": "Médiář",
    "feed": "https://www.mediar.cz/feed/",
    "status": "ok",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Digichef",
@@ -35,7 +35,7 @@
    "name": "CzechCrunch",
    "feed": "https://cc.cz/feed/",
    "status": "ok",
-   "new": 2
+   "new": 0
   },
   {
    "name": "Lupa.cz",
@@ -89,13 +89,13 @@
    "name": "APEK",
    "feed": null,
    "status": "ok (Google News; přímý feed: feed nenalezen)",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Search Engine Land",
    "feed": "https://searchengineland.com/feed",
    "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 403, text/html))",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Search Engine Journal",
@@ -107,7 +107,7 @@
    "name": "Search Engine Roundtable",
    "feed": "https://feeds.feedburner.com/SearchEngineRoundtable1",
    "status": "ok",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google Search Central Blog",
@@ -185,7 +185,7 @@
    "name": "PPC Newsfeed",
    "feed": "https://ppcnewsfeed.com/feed/",
    "status": "ok",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Hana Kobzová",
@@ -250,7 +250,7 @@
   {
    "name": "emailmonday",
    "feed": "https://www.emailmonday.com/feed/",
-   "status": "chyba: HTTPSConnectionPool(host='www.emailmonday.com', port=443): Read timed out. (read timeout=15)",
+   "status": "ok",
    "new": 0
   },
   {
@@ -263,7 +263,7 @@
    "name": "ActiveCampaign blog",
    "feed": "https://www.activecampaign.com/blog/feed",
    "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 404, text/html))",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Social Media Today",
@@ -281,7 +281,7 @@
    "name": "Hootsuite blog",
    "feed": "https://blog.hootsuite.com/feed/",
    "status": "ok",
-   "new": 0
+   "new": 2
   },
   {
    "name": "Síť v malíčku",
@@ -305,7 +305,7 @@
    "name": "TikTok Newsroom",
    "feed": "https://newsroom.tiktok.com/en-us/rss",
    "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 200, text/html))",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Jon Loomer",
@@ -413,52 +413,6 @@
   "Lupa.cz": "https://www.lupa.cz/rss/clanky-samostatne/"
  },
  "seen": {
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTGhZY3BxbERQX1F6bDVRYWRFTk1WaXJlRnAwRlBlMU9ZbVFQdGhmd3BCQTJmOG9zaGVWbFpHU3Y1eC1meldLSmNuSDFSaFVQQVNIaWx3RC0wU2x3aXRN?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mZUNDS001ODVkUTM2aXJaMFlQLTRiQ1BlbUlVQmlseWJJM3JfWWt0eFJ2NU1IU0JkVmNZUUIxQy1QaUNLX1hndlpHdUpyZ2gweURURmk3eTN6cHc3WER3?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/google-removes-featured-professionals-lsa-ads": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.semrush.com/blog/starter-vs-pro-plus-plan-comparison": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.semrush.com/blog/semrush-vs-moz": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.searchenginejournal.com/rank-tracking-broke-in-september-the-future-is-measured-by-brand-revenue/592783": "2026-10-21T20:16:04.757281+00:00",
-  "https://cc.cz/roboti-v-tovarnach-satelity-na-miru-nebo-zvuk-do-ai-videi-nvidia-se-zamerila-na-evropske-startupy": "2026-10-21T20:16:04.757281+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/google-tests-ads-in-ai-mode-with-personal-intelligence": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.seroundtable.com/google-video-robots-txt-rules-42355.html": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1pZbFQtbnZzUktiWnlBSUpJMHBTUDQ0NElLZG91RDZfYWZGRnY1X214aGhiZU9yaEJtZ0tmOXNKLXFBTFlqcFF5dE5neWJCMXhocTRmVTdOZFdXUnBleFRBZThVaEJOQVc3VF9XaFZEem81NXE3YS1yQkhlODZtMg?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHNUQmZyRFRIU0Q5ck94NG5rbzN2R2E3SjJXQXBwc0NuclJFeTZoNnYxMGxGM1RpMDh5eDBQMmF1Y20ySGNNVE1vQWJZSHlUXy0wajYwRlZOUHUxd3pPbDZSQzFHNm5CeXlJczl6V1FJcFdFUGN4VlNlMmFjMnpLS1Npclc0Mk1CUGFVMndxOEJVWXo2b2QxUWVqOVpvQjN4TWE4MHNwTXBsYnlV?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.lupa.cz/aktuality/php2shell-kriticke-zranitelnosti-v-php-davaji-utocnikum-moznost-spustit-kod-na-serverech": "2026-10-21T20:16:04.757281+00:00",
-  "https://blog.hootsuite.com/employee-advocacy-program-examples": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.semrush.com/blog/how-feature-upvote-fixed-its-google-ai-overview-answer": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.seroundtable.com/google-php2shell-42353.html": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.seroundtable.com/recap-10-21-2026-42348.html": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xdHlZM3RRdkFzd2tYODB3MHROcWhTV0QyT0Z3bjBXbFVhVDRXcUl6ODNVSFY4ZDdWMUdNc2Fpam0ySWM1ejV2N1MxWjE4c2VUbHFmenlWTVpkTDRyVkFsMlVZWHhrSkxPcTZ5ak00S0dzQVY1RGZHN0c2U2o?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtSkIyYWI5S3NrSmJBMDFfckRjeXRYbDJPOG5rYlZHczdJMXptTTdTS2xPOER5VGNwejdaUTVTYkRMdk01Z002Y3NOVWsyc0VDdVZvYldZcVIwM0k2SFloOTJtbEFyRzRVZTFSNENkdkt3Sy1tbjNBWHBiVHg?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tQ1o1V2dQVURGelpUNGMzejRmRV9tX1liSDU1a21IX2tIRlJGYTFTNE9Sa21LMGJLMTZ0eXRQaFZCWk5PVUw3ancyalpQZEw1LTZFRElqYUVXLWhpUmZoNFp2LVk3VGdPMFdvczFQMGxzbHVVaUJFSm5NQ0lsQQ?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9GQVIxS2lfWEFGSEZpVTdoVGo5SlYxU1ZUWTZJdjh1ck05TkJnNXotdVVoVlo4WXhNcUZLUHY4Mmlnd0lfOXl1Tm1fN0FZX1hHWkV4WGhjVERtQ09rb3JUZnlSV05SOG9OaUljV01SdnpQYXB6VTdPNVNOcFhZdA?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.socialmediatoday.com/news/tiktok-shares-black-fridaycyber-monday-promotion-tips/833546": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0LTBSQVI2Z0FZcGg5X0xVVnMzV3NDTkg3MzF1bTNvWmZiX1BYZlNqSV9hb1ctamdKU3JuLUxBUGJCNElSb2ZPNlJWa20wckFIY0ZUQ0xINzN5RVFEekZVbnkyNU1ESnpiQmFVTWFoRHJhWmxxUzlkbHJYMGw?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pWWowVVRxV1B3RzRJM1pNTUpKWjJSM0lPdXE2eXBSVWxEcGphQ3Q5TTdNeW1Sb0w4b0JGUmZheXJlYmFoVWp5VjdKRVczejdsVThRTGd4RzZNX2pMOTZ4blAweS1Gb19Nd0dXZ3NzWXk2UElIWHVBdzFYNA?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWhBdFNaRS1qVDQxeC1ERExXM25fSFE5bFNNa3R6bE5lVGtnU0JPV0RCX1NtTFVHUk9waG9mNUZiRThfOE5YTGNpUm4xU3oySG1jajB3TXB5V3pJQnVQN2tYclQxT3g4ZWc5QnhnTUstS2dsNTVYMkYzOEpnbFNKZnlGSDg3WHhFazJGVVRkaU1wUQ?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJjNU5MNlcwX0FUMGpOQkdtaGl2V18ydDZ1blFJcHRPWmU4SnlReVc0ZFJvalJ6UjlpZ3l1cGdTU2VSMm5aMmVNMHVnbTdGa2lCNy10S3ZxNVUxNXkzNEl5cWpZWnNQbnBBcTM4Nm1fQWwybFR1NS1JTFV0WUx1dXZMMEtmOWs1T2c?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://blog.youtube/culture-and-trends/youtube-generative-ai-video-creativity-report": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGlMUjdRT1dmM2dDZmxHUWJzZjZndTFxRmpKX2IzM1Q0cFVyNHRoSjRHWUdpel9DdGZfNTlLeEo3NElMcmo2anpQMy1JakM3blgzbVEtM1l6Z0RlV2owZDJfVnN3SmF1THFKY3hFVjRNOEtLaHVKcTZsX1FaYldxUnlBbElHVzR6Uzh6dw?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1McjRyYS1PV0dacEpQcVVBMi01azN2dkRBNHV3NzFWZzJUS2hOdUNaZ3FPdHhQSElCeTlRb2lVc1NaUGNaSjVTR2lJcUFiQV9KNHRMaTllMnYzeFFlbkpDR0xPeWJzRS1lMWVDVVozYzViRUJhQUdYbUFRcE9VakE?oc=5": "2026-10-21T20:16:04.757281+00:00",
-  "https://www.socialmediatoday.com/news/meta-offers-creative-ad-targeting-for-specific-audiences/833672": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.socialmediatoday.com/news/meta-adds-users-and-revenue-as-ai-costs-climb/833671": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.searchenginejournal.com/updraftplus-wordpress-plugin-security-breach-enables-backdoor-attacks/593909": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.mediar.cz/vykonnostni-marketing-jak-merit-navratnost-investic-roi": "2026-10-21T23:28:28.195001+00:00",
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NUHF2WjB5S0NVb3pESlExWlRTYVJZaEhiZnBrck9QdFBnTnhjVnJsUFQ1UkY4bUw1NDRQMG5RTklqZkpWdVNFOXRWT19BTkt0UzNOaWJsc0NjQjRobFAzX1N6Z21sbWgtTWVJRDhiQUJDX1c2SFNj?oc=5": "2026-10-21T23:28:28.195001+00:00",
-  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tMGY1Rnc5bTdtQmliMUF1LTVGZGJ5VnhFTTgwQnRVZ19FUW1zLUZaTlRmd0xkenlqdm9vNm5adnBBd2ZvRkM0MG5BcVJtM2luZ2ZKQ3JaRGdHc1c2S1E?oc=5": "2026-10-21T23:28:28.195001+00:00",
-  "https://blog.hootsuite.com/measure-employee-advocacy-success": "2026-10-21T23:28:28.195001+00:00",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXFBMl9nUHhfR1o2TkZxNmVzNzFWclJGMTRsS2hDcGU0MnE5dEl6RXJMbTM5bzZLSkJWRmQxYjc5TU1Rbkl2M0VFQnBReGxJR3BYaHhhMWNSUWR2NWZ3N05yMG5vcGljUFFNYWQxV3BsMzJoVWM5SE9abHp5OVMzZA?oc=5": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.marketingbrew.com/stories/poppi-dallas-cowboys-cheerleaders": "2026-10-21T23:28:28.195001+00:00",
-  "https://blog.hootsuite.com/social-media-healthcare": "2026-10-21T23:28:28.195001+00:00",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaaGViajl0c0hWMXVIRFp5ZGswUm12QWVaNVpQNUZmNkFfUk5fd1dLMktLZDhZN014WjlocjNSbDZhNEZMbHVGbTFSS0xfWmFvUWpuM2t0NjItZw?oc=5": "2026-10-21T23:28:28.195001+00:00",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03OWZHWEp0RGJ3N21jS2t1YXdwRi1BdVMwUnJIeWY5T1VWTkNZWWdBeXBaWHU4SnU3Yl9JM0dPdDhLZlFUeG42TURiTFhzWWszOVhmbjF5bFYzOU0?oc=5": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.searchenginejournal.com/google-reminds-sites-to-serve-503s-during-server-downtime/593873": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.socialmediatoday.com/news/youtube-shares-data-on-how-creators-are-using-ai/833657": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.socialmediatoday.com/news/youtube-adds-temporary-pause-for-hacked-accounts/833651": "2026-10-21T23:28:28.195001+00:00",
-  "https://www.socialmediatoday.com/news/meta-shares-more-information-on-edits-plus-subscriptions/833646": "2026-10-21T23:28:28.195001+00:00",
-  "https://sproutsocial.com/insights/sproutlink-vs-linktree": "2026-10-21T23:28:28.195001+00:00",
-  "https://sproutsocial.com/insights/black-friday-social-media-strategy": "2026-10-21T23:28:28.195001+00:00",
   "https://www.mediar.cz/televizi-barrandov-prebiraji-radiokomunikace-ziskaly-licence-na-vsechny-tri-kanaly": "2026-10-22T09:30:52.536763+00:00",
   "https://www.searchenginejournal.com/google-ceo-sundar-pichai-views-search-absorbed-into-agentic-layer/593923": "2026-10-22T09:30:52.536763+00:00",
   "https://ahrefs.com/blog/ai-share-of-voice": "2026-10-22T09:30:52.536763+00:00",
@@ -5084,7 +5038,13 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJzcGw3YS1Wek1TaVRhb1FzaEk3YWxjcmZIclNWVEZoUWdFMC1VNGtmUWV2RExFUVBSTmxnVU1MVldHejcwSDlUaXlaVG95Nm9RQlMwTEdUbHptMThCNkFBbjFLRnA5eVotYVVackFOeFJLMlhiMXZMQWFva0Zfd0FDTE9mU0ZZLV90Zl9HcG1zLW9XWW50R0NTN1NRTnlZM3RFeTdPU2pvRGtOeTZR?oc=5": "2026-12-20T20:15:36.358774+00:00",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFkzcTdlZ29hZWxEZlZ1RWZpVGVzMVhfWHcydlpKdm5PZWxFWlkzZGRqQVVwUFFZTDNzX3VOMEdQeFJJWk85UXBUeUgzc19hQUlaVTA1VUtCV0NyYi1JRjRhZ084ekJ2WTEwTEI2bkI4UVJQckNycDZsTFgzNHNQYXJBOFlBQ0hDemhYX1k3Y1BSSUNwOS1QZ3FaZHBZRDEzMzdTMnIyQ3hjSVRpNHR4Z1E0NUFOUFdGNjlRei1SV3g?oc=5": "2026-12-20T20:15:36.358774+00:00",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tbWZMX0dXTFJvOTNFQnNGRVdrb1VwNVprbHFrNkdST0pmQktfNG4xM284UWE1Mi1leXFfQTNseGhJeVFpdDc4ZWEzYzZlajNPUUpxd29TYWpKZ1pKb1BJMQ?oc=5": "2026-12-20T20:15:36.358774+00:00",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5": "2026-12-20T20:15:36.358774+00:00"
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5": "2026-12-20T20:15:36.358774+00:00",
+  "https://blog.hootsuite.com/best-time-to-post-on-tiktok": "2026-12-20T23:43:09.780713+00:00",
+  "https://blog.hootsuite.com/social-media-compliance": "2026-12-20T23:43:09.780713+00:00",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PM3l6ZWcweUdjYzNRUjBPN1hFQVRfTXNrdGlsOXIzOFVibGdBNHZoUk9fQ0RxN2xmQWo4YUZJNm1aR3BQY3czMGw4Ul9LdjRaUmFsSndwNElvUHlkZFpYVUtPa1JUMHdHT3FF?oc=5": "2026-12-20T23:43:09.780713+00:00",
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fUWJ0Ti1Pal9GNlM4VFRhQjlieUdnWVhVZzREYzdqMHRZQU5nTmNNclZpejl4Nm1EaUtUd2hLSU5BRUxGX3MxTURzaUQ?oc=5": "2026-12-20T23:43:09.780713+00:00",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmR3bVg1OUtvWnFwYzAyRWNBU0diSE1vaHRmVnVtYUVVZHBCTU81WnBRMV9FSDJGeGk5MF9UcTB0alRhb3NSTmNiMGQxelN1eGhjRlRxOVh4d3lYZjEyYWN6ZXVGZTJRSnZUVXJTeEVvZG9GTlB0VjlORUR2NFJsSlFmU0JLcTZ1Q1NpZ3FoTEtVYmkwNk9qSjhB?oc=5": "2026-12-20T23:43:09.780713+00:00",
+  "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd2Q5X2ZKRTlkcUF3clZxTDRHaWZFbzJ5T2tKNkFMNGlwdkpNT3g0RWswZXN3elVFQm5WZl9PN2E4ZzZhdEYxc1ZFMkxTVDhpMExaUll2OEJvaEJGa2pDcFk5azlsbWpDbzI0WUxmVEp1REQtZ2h2aDVwYUxRUUxfT29QV2wwd1dsWU42WlRSc3lxTkNHRE40Q293VWp3N3F2bVEzaFpRZGI0TF8xM1FtLWxnU2FGME5wSWhKd0ZoQkllV0lNaHlKVkNYZ1Z3MVRQYTM5NHQxN2VKeXpRQjRKbGFmZXZJZEFsZ1R1QWpxc1IxRzZfdDBvMThmRlhUVlg3?oc=5": "2026-12-20T23:43:09.780713+00:00"
  },
  "events": [],
  "persona_rescore_v2": true,
