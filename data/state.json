@@ -1,17 +1,17 @@
 {
- "last_run": "2026-12-21T12:04:12.015511+00:00",
+ "last_run": "2026-12-21T21:15:52.570999+00:00",
  "source_report": [
   {
    "name": "MediaGuru",
    "feed": "https://www.mediaguru.cz/rss/",
    "status": "ok",
-   "new": 6
+   "new": 3
   },
   {
    "name": "Médiář",
    "feed": "https://www.mediar.cz/feed/",
    "status": "ok",
-   "new": 3
+   "new": 5
   },
   {
    "name": "Digichef",
@@ -35,13 +35,13 @@
    "name": "CzechCrunch",
    "feed": "https://cc.cz/feed/",
    "status": "ok",
-   "new": 6
+   "new": 4
   },
   {
    "name": "Lupa.cz",
    "feed": "https://www.lupa.cz/rss/clanky-samostatne/",
    "status": "ok",
-   "new": 2
+   "new": 0
   },
   {
    "name": "Collabim blog",
@@ -71,13 +71,13 @@
    "name": "Marketing & Media",
    "feed": null,
    "status": "ok (Google News; přímý feed: feed nenalezen)",
-   "new": 7
+   "new": 6
   },
   {
    "name": "Seznam blog",
    "feed": "https://blog.seznam.cz/feed/",
    "status": "ok",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Heureka blog",
@@ -95,19 +95,19 @@
    "name": "Search Engine Land",
    "feed": "https://searchengineland.com/feed",
    "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 403, text/html))",
-   "new": 0
+   "new": 4
   },
   {
    "name": "Search Engine Journal",
    "feed": "https://www.searchenginejournal.com/feed/",
    "status": "ok",
-   "new": 0
+   "new": 3
   },
   {
    "name": "Search Engine Roundtable",
    "feed": "https://feeds.feedburner.com/SearchEngineRoundtable1",
    "status": "ok",
-   "new": 0
+   "new": 9
   },
   {
    "name": "Google Search Central Blog",
@@ -125,7 +125,7 @@
    "name": "Semrush blog",
    "feed": "https://www.semrush.com/blog/feed/",
    "status": "ok",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Backlinko",
@@ -149,7 +149,7 @@
    "name": "Lumar",
    "feed": "https://www.lumar.io/blog/feed/",
    "status": "ok",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Rank Math",
@@ -179,13 +179,13 @@
    "name": "Sistrix blog",
    "feed": "https://www.sistrix.com/blog/feed/",
    "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 200, application/rss+xml))",
-   "new": 0
+   "new": 1
   },
   {
    "name": "PPC Newsfeed",
    "feed": "https://ppcnewsfeed.com/feed/",
    "status": "ok",
-   "new": 1
+   "new": 2
   },
   {
    "name": "Hana Kobzová",
@@ -196,7 +196,7 @@
   {
    "name": "Jirkont",
    "feed": "https://www.jirkont.cz/feed/",
-   "status": "chyba: HTTPSConnectionPool(host='www.jirkont.cz', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jirkont.cz', port=443) at 0x7f58ff6f4950>, 'Connection to www.jirkont.cz timed out. (connect timeout=15)'))",
+   "status": "chyba: HTTPSConnectionPool(host='www.jirkont.cz', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jirkont.cz', port=443) at 0x7f3fd6c2e540>, 'Connection to www.jirkont.cz timed out. (connect timeout=15)'))",
    "new": 0
   },
   {
@@ -214,7 +214,7 @@
   {
    "name": "PPC Hero",
    "feed": "https://www.ppchero.com/feed/",
-   "status": "ok",
+   "status": "chyba: empty feed (HTTP 403, text/html)",
    "new": 0
   },
   {
@@ -233,7 +233,7 @@
    "name": "Mailujeme",
    "feed": "https://mailujeme.cz/feed/",
    "status": "ok",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Litmus",
@@ -257,19 +257,19 @@
    "name": "GetResponse blog",
    "feed": "https://www.getresponse.com/blog/feed",
    "status": "ok",
-   "new": 0
+   "new": 2
   },
   {
    "name": "ActiveCampaign blog",
    "feed": "https://www.activecampaign.com/blog/feed",
    "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 404, text/html))",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Social Media Today",
    "feed": "https://www.socialmediatoday.com/feeds/news/",
    "status": "ok",
-   "new": 5
+   "new": 0
   },
   {
    "name": "Sprout Social",
@@ -299,18 +299,18 @@
    "name": "Meta Newsroom",
    "feed": "https://about.fb.com/news/feed/",
    "status": "ok",
-   "new": 0
+   "new": 1
   },
   {
    "name": "TikTok Newsroom",
    "feed": "https://newsroom.tiktok.com/en-us/rss",
-   "status": "chyba: empty feed (HTTP 200, text/html)",
-   "new": 0
+   "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 200, text/html))",
+   "new": 1
   },
   {
    "name": "Jon Loomer",
    "feed": "https://www.jonloomer.com/feed/",
-   "status": "ok",
+   "status": "chyba: empty feed (HTTP 200, text/html)",
    "new": 0
   },
   {
@@ -353,13 +353,13 @@
    "name": "Google Marketing Platform blog",
    "feed": "https://blog.google/products/marketingplatform/rss/",
    "status": "ok",
-   "new": 0
+   "new": 1
   },
   {
    "name": "Content Marketing Institute",
    "feed": "https://contentmarketinginstitute.com/rss.xml",
-   "status": "ok (Google News; přímý feed: chyba: HTTPSConnectionPool(host='contentmarketinginstitute.com', port=443): Read timed out. (read timeout=15))",
-   "new": 20
+   "status": "ok",
+   "new": 1
   },
   {
    "name": "Copyblogger",
@@ -371,13 +371,13 @@
    "name": "HubSpot Marketing Blog",
    "feed": "https://blog.hubspot.com/marketing/rss.xml",
    "status": "ok",
-   "new": 0
+   "new": 3
   },
   {
    "name": "MarTech",
    "feed": "https://martech.org/feed/",
-   "status": "ok",
-   "new": 0
+   "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 429, text/html))",
+   "new": 1
   },
   {
    "name": "Think with Google",
@@ -395,7 +395,7 @@
    "name": "Marketing AI Institute",
    "feed": "https://www.marketingaiinstitute.com/blog/rss.xml",
    "status": "ok",
-   "new": 0
+   "new": 1
   }
  ],
  "feed_overrides": {
@@ -413,79 +413,6 @@
   "Lupa.cz": "https://www.lupa.cz/rss/clanky-samostatne/"
  },
  "seen": {
-  "https://www.mediar.cz/mia-korab-se-po-15-letech-v-londyne-vraci-v-symbiu-ridi-rozvoj-klientu": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR29zWXh2VHM1dVVFRnV6QlBIT3lka1ptVTdzZkNtLXh2TnViaHJBN0dvTU0zVDhzQ1pfb3JoSWpTUnJiUXpRMzdUT1ZsVVNTdmw2cjR1b1pDMHJnOHQ4RmVVUEJ5bFV6QWVpZ0o0cld4SDFnemN5QXhNdGoxMkJvTW9R?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.getresponse.com/blog/best-sms-marketing-apps-for-shopify": "2026-10-22T15:24:03.254342+00:00",
-  "https://martech.org/chatgpt-sends-less-than-1-of-googles-traffic": "2026-10-22T15:24:03.254342+00:00",
-  "https://digichef.cz/dokaze-ai-napodobit-autentickou-tvorbu": "2026-10-22T15:24:03.254342+00:00",
-  "https://cc.cz/nakupovani-online-potichu-zdrazuje-e-shopy-zvysuji-ceny-dopravy-vyvazuje-to-ale-zrejme-jeden-trend": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/google-business-home-42363.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.searchenginejournal.com/getting-indexed-no-longer-means-getting-visited/593412": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hMXlZcnYyR3A5YkpKYklyTTZhNV91aEJGR2xhQUc3QlNTdTQxRk5UUWo3UmpBUjQ4cmFxTUZzYU5VVHh3Vnk5NkxhX1RVVGZfOUpBT1BFM0NUaWlHazVxU2NiMkFyZEluV1Nr?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/recap-10-22-2026-42360.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/demand-gen-campaigns-now-accept-html5-ads-display-network": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.marketingbrew.com/stories/retailers-flock-cameras-brand-reputation-risks": "2026-10-22T15:24:03.254342+00:00",
-  "https://cc.cz/ted-uz-zadnou-hranolku-z-mcdonalds-nevyhodite-navstivili-jsme-jeho-prisne-kontrolovany-bramborovy-raj": "2026-10-22T15:24:03.254342+00:00",
-  "https://ppcnewsfeed.com/blog/ads-in-ai-overviews": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.lupa.cz/aktuality/firma-ceskych-radiokomunikaci-ziskala-licence-pro-vsechny-tri-stanice-barrandova": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnZRUkVqZXRCX1hndS0xamVkZmY2S3F0RENpcWpIT0VnY1hYby11dVpaUXY1elZyNk1YeXZvQk1VNElOc0RKdGhEalZyT1JuUDBoRTVxTEotbFFFUzV2ck5Bc3JaRUhacXdmWk1kNlUxX2lmdTVFdi1JUXJjR3ItaDlUNjVKcUloU19PbHhUY2NnYTlBelpvVkNn?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-october": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.mediaguru.cz/vanocni-vysilani-ct-prinese-novou-pohadku-krakonos-a-basnik-na-novy-rok-film-neporazitelni": "2026-10-22T15:24:03.254342+00:00",
-  "https://martech.org/how-to-build-a-reliable-source-of-truth-for-ai-agents": "2026-10-22T15:24:03.254342+00:00",
-  "https://martech.org/creator-content-shapes-ai-product-recommendations": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0ZSeGNlaXYwLThDWURpMThyekZEeUNBaGhtUkswRWtHVkY5eEJ2OXJnYWhZR0VaU01IYjBOcktsVlAyWUs5MG5SU3JLeUh4bGc2aERwZVZZR1Q5Q1Z4czNPejRJa0RheklkN2dmNjM1blZ2LUNKLTc2QXhUc01nSk1DQk9vWjlCNm5kTTJKNmo4bGdJZlFGaWMzMmF5RWs?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://cc.cz/uveze-tatru-nebo-70-vojaku-vojensky-pasovy-obojzivelnik-i-dalsi-ceske-obranne-inovace-miri-do-sveta": "2026-10-22T15:24:03.254342+00:00",
-  "https://blog.seznam.cz/2026/10/seznam-zpravy-spustily-obsahovou-sekci-sz-investice": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.searchenginejournal.com/why-reddit-belongs-in-your-pr-strategy/593602": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVp6RF8tSFpObG00QTl6UExXbmwyQmxXRmxsME5uVW9zaFNxY0ZCZF9rd2w5bkcxejhkT3dJNUIzSWFja252VUpuVUlZaGdYN1N4TDhMTjNNRWdESjNacmRGUW85N3pHakkwNmlVdHI0czZvUzBoNi0zNWU0WWtmTQ?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/online-gambling-ads-allowed-two-more-nigerian-states": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/google-local-panel-layout-42356.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/google-ads-translation-tool-42351.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/google-ads-customer-lifecycle-goals-update-42358.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/ai-search-studies-42359.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/google-ads-product-attributes-42354.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://cc.cz/za-kazdy-prodej-da-konzervu-kockam-v-utulku-kreativec-od-prusi-nenasel-hru-jakou-chtel-tak-ji-vytvoril": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.seroundtable.com/google-ads-russia-ukraine-42357.html": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.searchenginejournal.com/google-illyes-robots-txt-crawling-ai-training/593957": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.mediaguru.cz/eurosport-a-hbo-max-predstavily-zimni-program-biatlon-v-novem-meste-i-svetove-sampionaty": "2026-10-22T15:24:03.254342+00:00",
-  "https://ppchero.com/ai-wont-save-you-time-not-at-first-a-ppc-experts-ai-journey": "2026-10-22T15:24:03.254342+00:00",
-  "https://cc.cz/dlouha-leta-chodil-kolem-stare-pily-pak-ji-zachranil-pred-demolici-a-ted-tu-postavi-pres-sto-bytu": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.semrush.com/blog/seo-at-scale": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.socialmediaexaminer.com/the-secrets-of-human-behavior-applied-to-social-ads": "2026-10-22T15:24:03.254342+00:00",
-  "https://contentmarketinginstitute.com/ai-in-marketing/ai-answer-engines-brand": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEpXQ3E4SlowSjFJdVA0OGFab0l2YVNHTDdLUHVPclhlb0Q4aV9FZThUTzVWSVVqY1lzOUliTG9uendldkhZQXVRajR0eE9xNGpHc3lNclVSTm4zU2hzVldoVzJtT0JuWWM4ay1Sc2dfcmJwQ01FVHVZRnpJdmlxbkFGQldxNVNmWVJqekwyMV9CSmlBRVNwdF85dndmNFNXT18zSEExVEN0NE1LaUlhV3A0c1A2N25TZGM3dEZCTEY?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://www.socialmediaexaminer.com/task-automation-tips-ai-build-landing-pages-and-industry-news": "2026-10-22T15:24:03.254342+00:00",
-  "https://ahrefs.com/blog/headless-content-marketing": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFpsNlQ2dGQ1TUgzUXhWNWpwbWUyMHZYUzI4RDc1LUFXSmp3aVB6enAyVERhRmkweUdHNUg4MWV2WDFfLWZtU0tJQldSSElFZjI2RkhoNHRWUE9oY3E0SFF2bzVfcFVVQ0MxWHBEQVRCWS1LY0JEVmdWRUxNcmFPS0tVM2NoUGlCUnB0dVEyQ0o0bGdqNFdMTzU5cVd3dW1QWDhFV2U1ZXBYTmFkX1NmUTZRTHYwVGhPekR6c0pvcw?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcllsOGs2R1hZRG4tSTNxcUdFeGdmTDd4aERreGpSZkJuN3dGWS1HNjdTQUVXNUdDNllwMTdhWDhQNHdjcnZPcVpjWFpUaWxxZFFkSjVuZS04bjdsT0lpNGpSLXNKSWN6eUJNckR0WGtwWG5SUkdpTzlnVUJOTTlmSU8yRlNiTUkxUW8wcUNMNkpXdHphQlBuemNNWkVHa0t0cTZITnE2WnNaRWRJU0EtbTFvZXhrWHMtRVlvTnpIcjYtMmg4YTFKd0xTbjVZcVRneWhPbHZ4RzJoV1kwcDY1bXhBZUxkeTVu?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYUQtWUMtSDdCNi1YQXNucjJmMVE2R1Jua0lFN2JKc2N5ajR6bU43OEJKbmNyOEt3eFVvc2RYb2xlMHo5TE1aSnlrdHAzUkFSREk4cHNqZE5tc3lPQ2F4ZmF5OHVHX2VJSWJyTEhxQ190N3NYeGc?oc=5": "2026-10-22T15:24:03.254342+00:00",
-  "https://about.ads.microsoft.com/en/blog/post/october-2026/2026-microsoft-advertising-partner-awards-apac-winners-announced": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1htdUN3WFoxUm8wVUJfcEY5NUw4VDVBSXJOTXo5M1dGUG1UYll2S0tvLU1ZeHJLcm83ZV9MUlhQbnE1RVYzN0xtOVBfTUVTc04yakZ3S0ZzTV9MOVVpRTJCclc2VkdiWkREWXcycnFNaUVtSlFDVnZFSHlCMVE3cDhKUnB6LWoydEFWaHhheFJGcWF3ZUNLQ25WQWZmT0ZlUUE1WEdReTNjQlE?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.searchenginejournal.com/ask-an-seo-do-comparison-posts-roundups-listicles-still-have-any-value/585084": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkM5R1lGcnJDZ2pvVlNsZEF5aWVvRE95YzQ2VXdYLU1sRllMSTFScnJWR0p1SjBFbGxKX3RrSVJ0X3pHRUE4MXdQYUdMX2NlS0tDUW5TM0k2MlNEZjJwYm5vTGx5M0RmczJLVnlTb1VEQ2phWm5CS2x2NlY5eHZXVm1n?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uOWpBZ1R4VHhhNlRGeE9FQm0zV09Rd0Z2S05xWHowMVhkdHVheG03VkhEZU1VeWI0SU9MY2lIaUQ1Q053Y29OMXM4YnJ0cnlaR1JCMThIWkg?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://sproutsocial.com/insights/social-media-team": "2026-10-22T20:13:57.883765+00:00",
-  "https://cc.cz/z-peti-milionu-na-ctrnact-bydleni-v-praze-za-deset-let-prudce-zdrazilo-rodinne-byty-se-stavaji-luxusem": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnVHaUY0ZkRzRVV4RFV2WUxPbFdxN0Z2Vi1kalFMa3lHMjRmYUVXVzF3NFBaZjlRQWpIQjl4eHg0blRPeUhmeTg3UzRJRVFXVXVOU2hXZWlIZjFraTVMT3d4TjlRbUNuMllkR3lQekRTRDZXUFVJbXlXYXJBaHRGWnlDYVVqOWJJMDVLZHZlZ3h6YXY3eUhXRXBXaW1KekRaaWNVSVlTamhtbDZrUWNrb3JsazBiQ0dYampld21aczE?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRVRMZ2p6OTVjSHpSRExGX21weTgzY1BWVFpmd2ZFRE5mVzZIeDRKWGduQVhhTGVHM1dhYjhxMDhVMHgzd0lSZ0NiUy1JdHdOOU85MjZLdEFEZlIwZ1B0MkQyTjF5N0Z5cXZWTmRKZ2wzeWdaUE8xNE9OTDIyMFlPcklDamNxYVpROEp3dzZBejJqZEpYRmdfdjhMWldFWTA5ZUxNT2JNVWpmVllDc01lSDFJeEExaGI3QWxnWWloRmE?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://ahrefs.com/blog/affiliate-marketing": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DMGdNbEYtaGI2Y2Q5eEFraTA4SXVjZ0FiajFna3FWcnpJaE9sbGU3UFozZ3JSZlRnTURTY3dIQ09SQ21jSHZBLUo3ekM0SjJid0swMDVuWHUtenRDT1dLUUM2eWp0WWJFeEhzM2Ntcw?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpdGRzRHZvX0UySy1qbEItYTFmTzJMMUFPdzNUeTItaEFtNTJPUlBrNmZvc2JEbjZRemJKUWxzMVZIQ2dVdTByLVVXZHFXeEY3THFPRTFQSzFHdw?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.searchenginejournal.com/openai-details-chatgpt-llm-ad-stack/593857": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.mediaguru.cz/media-club-zvysi-pro-rok-2027-ceny-televizni-reklamy-o-14-upravi-cilovku-na-19-69-let": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.lupa.cz/aktuality/slovinci-v-referendu-tesne-odmitli-zruseni-televiznich-poplatku": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.mediar.cz/cesti-vydavatele-varuji-pred-novymi-podminkami-mety-vadi-jim-vytezovani-obsahu-z-webu": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdzNubTVMX1Z5V1k2Q1pEenN4alRNclZqeFZKVFFCT1BiY210NG1CY0FuSXRVand5aF9KNjU5LThub2puNjZzWnZCbUt6YkJNelhsQUlUZ0FaVnp1cmlwM3htcTRYX2hHbS05bk1qTzQxbF9YZUtaVjBBZGRReW4wUmZhRFVGd2xzOXJtV0lvRi1kQjg?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/google-adds-icons-conversion-tracking-statuses": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.lupa.cz/aktuality/rrtv-znovu-resi-overovani-veku-na-xfree-proveruje-i-dalsi-pornograficke-weby": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.mediar.cz/galerie-reklamy/billa-sazi-na-cesky-kristal-ve-vernostni-kampani-nabizi-sklenicky-crystal-bohemia": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3Nnb3VVbDVuaTBtSUtzT0d2V19wclNUaldOa0VGOVRFTWZNXzVfdF9TVzM0RTBmZkZJMzNyOW1EVEQ4eEcxM0dlZGVRWVQ2Tmx1b1BId1VNQWNWU3lCLTJDVFlKVXRKRHNWQUVpYlItekMxMTNEcENUYVA1bks1Q09BRklrUQ?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.lupa.cz/aktuality/cvut-celi-kybernetickemu-utoku-doplatilo-na-kritickou-chybu-v-php": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.searchenginejournal.com/pichai-ai-agents-browsing-protocols/593986": "2026-10-22T20:13:57.883765+00:00",
-  "https://www.lupa.cz/aktuality/vysilaci-rada-zapsala-webovou-televizi-spolku-svatopluk-darci-projektu-poslali-statisice-korun": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14dkFHSDY2NDlid2MtenBNRFZlWEEza0pkeHNZb2tnUkpiMkxjUktON3lwSkV2dkNVTHgzcllHTVdrVXQxUE5qRWxCSDFDTFVicTJTc0psSjRROEVLSW9lbVFEOVlLVzQ?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDZlQ2hKdkljQm5LdTgwSGNLYjYyZ2FhcktXZ1c0bnlwVml4TG1SZUh6MUwwbUc5OU9NdHRKbEJlSjllU25zM2s3WWdQakRRZFBuUWVOb2Z2QlNlTW1rT1V0QmJzVTd6elUyMFV2Nm5tWHNuc2VicEJjaXpwSEwwQ21jSUZzYmtLV1dhaHNBQk9HQUwyU25qNXg3UGpNVlVoTmRlMVdvU1d5bF8tSjdZ?oc=5": "2026-10-22T20:13:57.883765+00:00",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmZvZ2xXcThSZVhSSklEaEZDMGdFNTlYVG95eUVBN1BmRXZaRUM0QTg3c1cyOUVlMXpLN2hscmJ0a0RGR0gtRXc2Y1ItNDVJNnJUS0I4LUxSVEdOQVJyX2dxazVRZUY5dDhXblk2b1RLck0yY0lLSnJQdmJ0Q0hONXI1VWdKMi12TUww?oc=5": "2026-10-22T20:13:57.883765+00:00",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVhrMVpfd3JVY01fZVgwMEY5ZGZnd3cwX09YRm1wMmtiWXdPamVkS01Ta3RDTVlIbk4zTE40amRSSXdXeGxYQ2hMZ2hjaW90cUhjNWxiUmw5cXV0anlCcHJYdVdZaW9LNFdubkRObnNMR0czZm9kbW10dHBOSUVTejUzWncxLUdNYlFUX1lTNnM2S0NwQ0dUZWh6LVBvUnowSlE?oc=5": "2026-10-22T23:29:23.968973+00:00",
   "https://martech.org/from-journeys-to-decisions-the-next-era-of-customer-engagement": "2026-10-22T23:29:23.968973+00:00",
   "https://www.marketingbrew.com/stories/world-surf-league-fan-data": "2026-10-23T09:27:11.522266+00:00",
@@ -5059,7 +4986,61 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGlDZ0RweVJocG11b0pjS0h0S3lXQ0JDMUFVWDJpQ2R6LXZqMzJSTHZFTWVTVW9XSXhxaUpubk1uZHVabjhicFA2cjJ3NUxvNWhOVkhDWHBtZkZtb3BiODN2aVJLVkZxTzJ3Q1BJYnRlcnFZRjY1cGF4YTY0YkI2ckdQNC1pSDJCR3AtenA1UHpWd0EzdFhYZHVMQks5cGg3RFNUM1VtejU?oc=5": "2026-12-21T12:04:12.015511+00:00",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1NpU09MSzRoUzJHSWhydmhhY2ZvczJXbGFzMzRrOUdnOW9ZTjNRbkdFd0duRWFHTDI4aWl4eElTcXVhU3cyblVfMlBfdUtEQ3Noc0R5RVhHUU95WkNQdFhiMEg4UGJZTTd3SDBhaHIzaDJfeEo1ejV2YmxOMWtCZXhsc1pjZUdaNkoyZTdWc2x5VzRic21zbThIdkdxdENuOHhVRlp0UmU?oc=5": "2026-12-21T12:04:12.015511+00:00",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemlkWTQ4Q1hfTV93R01XbXlKUEJkWEJNVkFTajg2M2pwR3U2UzFOLU1kX1V3YU0wYm1ZNF9yRFhoV2Zab2U1LWV2LUVRc3REUVM5dnp5YVlSYkY1MFd2RFBpNVNCTXAwOXJBU2hNNWdROG5VZWVTRWJvOXBYWnBJOFhvYlN4b280MFBpVE1sbHV6d1p2bUE2QWExdF9SblZ2M25HV3JtenM?oc=5": "2026-12-21T12:04:12.015511+00:00",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUExWNGczOTl0eXB3dGJtc3lBUTREeW8xUU02VjhYMWlkSGpMdGxXc0FtLXBud3FfX09Lb2JVcDhvZlppMjBmX3ZCM0RFQzFPZmdkYWdUWVExaWhxVTFabkJRaTR0aUIyNnBaUVhvaW1STHVyZmZod2xqTERMZk9UcnAwN2VNTEFGNnBrZHFqc0djVzd2anpIaTRUbGtGZFZ6UU9EVFM5b0w?oc=5": "2026-12-21T12:04:12.015511+00:00"
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUExWNGczOTl0eXB3dGJtc3lBUTREeW8xUU02VjhYMWlkSGpMdGxXc0FtLXBud3FfX09Lb2JVcDhvZlppMjBmX3ZCM0RFQzFPZmdkYWdUWVExaWhxVTFabkJRaTR0aUIyNnBaUVhvaW1STHVyZmZod2xqTERMZk9UcnAwN2VNTEFGNnBrZHFqc0djVzd2anpIaTRUbGtGZFZ6UU9EVFM5b0w?oc=5": "2026-12-21T12:04:12.015511+00:00",
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediaguru.cz/obrovska-mira-neodbornosti-hodnoti-navrhy-na-zmenu-financovani-reditel-cro": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist": "2026-12-21T21:15:52.570999+00:00",
+  "https://cc.cz/anthropic-zakaze-claudovi-pomahat-s-vyvojem-ai-sam-ma-ale-vyjimku-vyvojari-se-bouri-je-to-nebezpecne": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.lumar.io/blog/industry-news/seo-industry-news-december-2026": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2STVmclAzb2plTGhGNzEyVlplczRfdGJBMjdVMEpKMDNRekUwNF9ON25WQmtpa3p6Y0syNVdkV1JkSGZ0V0VBY2F1MXR0cGVyRzVMcWZkSQ?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://ppcnewsfeed.com/ppc-news/2026-12/long-canceled-google-ads-accounts-may-no-longer-be-reactivated": "2026-12-21T21:15:52.570999+00:00",
+  "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-santa-tracker-christmas-42812.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.getresponse.com/blog/anniversary-email": "2026-12-21T21:15:52.570999+00:00",
+  "https://cc.cz/nvidia-prisla-za-podzim-o-tri-biliony-dolaru-analytici-ji-presto-vesti-rocni-zisk-400-miliard": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGU1NHFyTWxBS28yVGEzRlNwb2FlZ1Bzc2VKcFJ5OWNnSkRDN1dUcU9EX3VfM19tV0dCQkRTMF9mRlExUnN3VFg4YmVnSjB2UU53VENUSDFuX3JldkZLanpkYV9UcjRuckF0b3c3NGx1UkRubUJaNExvaHpFb2hnVXR4R0ZPUHVIQXBvOVRnRi02c21oNUV5MlFob3NJNUR0UFJWRGtsbEtyb0hLYTVsM05sVmUwcWVCVFFlYW1tVlgtUTkzaEdDTg?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://blog.seznam.cz/2026/12/pozor-na-podvodne-inzeraty-na-sreality-cz-jak-nenaletet": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZLXZzc19DQ2I2eFZMX2VSS0NJTmtESkV6ajdQbzRwTTdpekYwVXB1ODUyQTE1ZlpUaGJhc1B2UmRrU3NZMFF1ZkppUUlRenBXVmc?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediar.cz/babis-ct-a-rozhlas-dostanou-pevnou-rocni-castku-ta-se-zvysi-pri-inflaci-nad-6-pct": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.getresponse.com/blog/ecommerce-sales-funnel": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediaguru.cz/babis-ct-a-cro-budou-financovane-pevnou-castkou-upravovanou-o-inflaci": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediar.cz/rada-ctk-mezi-svatky-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TSWR2NTA3cXdQcnk5bXNwQ0NfVWkzbFBLZWF1QnRmTGNfNEttNzA2SEF4cFdCbUZma2VlUmZuSTBMdjg1RDhmS1BBZjdvcV9FaUV2djQ5VVNKNUZXSGt4dUo0YUVhMmlSWS1la0pydw?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/recap-12-21-2026-42807.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://ppcnewsfeed.com/ppc-news/2026-12/google-lets-pharma-manufacturers-promote-otc-medicines": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2N6ZzlCM0c1YzZqWjVqYVJhSlZxdUQ1NmdONTJTRGxXVlhlTV8zdzNqRk1CLWJMMmF6WkxoWXNINHRBX2lzMm93dDdRTmxuczdJTWFjOGdENDQxR21ITXBaVDdpTDVFUTZHeVh6RDVpYklxZXNOcXFFWmh1TnNGTjc1MnFjcDg3SzBURGV2dzRaZ2VESzBSeVBjamgxYWw3THpsYg?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://cc.cz/ceska-hra-vydelala-miliardy-korun-s-umelou-inteligenci-by-dnes-vznikla-za-par-dni-rika-jeji-tvurce": "2026-12-21T21:15:52.570999+00:00",
+  "https://blog.hubspot.com/marketing/chunking-in-ai": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.marketingaiinstitute.com/blog/use-code-not-math-with-ai-maicon-2026": "2026-12-21T21:15:52.570999+00:00",
+  "https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics": "2026-12-21T21:15:52.570999+00:00",
+  "https://blog.hubspot.com/marketing/ai-search-landscape": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tUUzdRQkt3SkVpeDFWRWxRd2hLOWlvVDNlM01RSHRtZmxqVnNZTlUxWkx2dDlUUnhmTzZZRGVtc2hYZXBzeUZRLTVPWTkweWxuZVA1Z1hNTHZpSk0wcE1JWFVIY01QZVQwRzB4WEJVUTROUlF2MWU4RHNiaGFhR0M3MWJ6dw?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmdPQnc5bXM0S3ZwWVBnX3BlNGZKZC15MEllU1R0NUg5MzF3bEZ0d1JjaWtrRTlEc2NMQUN0Zy1OU2s2aTJuNzRWZUlVNDlOQ0tiVnBtcWhMdGxybDMxYVBnaXdxZVpqbG1yUkFDSXRsRUVqREtXaEstQWdSSVNfcWJ5Y1MxeFB4TFhaSHdR?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IVm1GRW9wMElzVWR3R21vNGs0M19keHRIazVRYkIxbktYNm5TdG5WdTlLeFZhRlA4aEJ5OEVpWnNSUThyY2tQRkZXUllSVEZ3a1VoaFhSNEFmeFdzeXZJYkZDamhDbGcxWWNJTC1nY3Q?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani": "2026-12-21T21:15:52.570999+00:00",
+  "https://cc.cz/tipy-na-jine-darky-pro-milovniky-jidla-sesit-co-vas-nauci-varit-kabelka-na-vino-a-film-kterym-se-projite": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediar.cz/zemrel-radni-ct-vladimir-karmazin-drivejsi-reditel-brnenskeho-studia": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnkzRnlPb1J1SEpYWk96eUxEeFVZUXZET19lZG91VUxyQjBOYklUUmpVb3Roa3ZrZG91LXhkU1hsaDVJX3dqMFZlMGpPa3h0emx0TnZWV0k4YTZUWkdTN3RtWnQ5eUZNYmZjUWNxWWh4WmpnZVdyWWJOYy1hQ1FaMjVnN0h2QQ?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-racist-ai-overview-42806.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediar.cz/nezavislost-ct-chci-zakotvit-v-pravnim-systemu-slibil-chudarek-rada-ct-ho-podporila": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdUxOUldxZFI5b0ZRaTF2Tms4bFdocENVQzR4VHNMaFhSb19wc0ZDMUhSY3kwX1ZaeWhCRE8wWFdiclpfSmE0bFo3dWFSa3BoSTc0Rnh5YV9sbjhZUTZv?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://contentmarketinginstitute.com/content-operations/poor-content-management": "2026-12-21T21:15:52.570999+00:00",
+  "https://www.mediar.cz/galerie-reklamy/na-chodove-funguje-vanocni-zona-harryho-pottera-pro-hbo-ji-pripravila-acomware": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uYVlZWWs0U0hhR2FHZEFrTXFUbkVmemI4eWh6emNuTVBUTlFlc3BuRTl3TVBVZHlnYW4xdGJiYVg4dU42bktrUU5OMW9GUm1rSVYxcjdNVE8xdDJYdVlKOGpTWjhfOHpfMkE?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fV2wyVDEwa3pMdTJjWTZCZlZSZ182M0F0aDBndmlzLTdqQUNUQjVKUGdkRGVia0xRNDdNOUZpaTc4Zm9kUmR6UDc1Z0pIdF9HekZGdHhrTDh5UlM0M0hn?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2WUxwZWp1Nm9OeDhTUVhSUHVlV2hDdHprUV9LVndiNTJzOEdqZ0pBdU1fSk9LTEp3b3hGMTNnc2RJbGROWW1ZWDdad2ctT3BEZmN1VGZBMA?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVFZaOVJKX1RSY2pBYlQyelJuYXlfMDRtcFJEWjhxaXlfVHFmZXE3YU5oU3JqUUFfOTNHTW1Oa3dVMmlNYkM0akZHM25HbWtoUlFvTWx3MWxWY3NqQTZIZmtmNGxvSFlZS19Rb0hJMTEtMDgzT2FRdE9iX2szbkFyUVl3a3dTay16NGFMekxBdEtWRnVFQ2FVOXdqMU44LVlLWjU3YjJ6Q1lFUkpzS19nU2pzT0lubEdZS2Rick1YaWNyY3FRVGNNYU1YdmE5djR1T1VldW84Y2V5eEloOVFYN2Nn?oc=5": "2026-12-21T21:15:52.570999+00:00",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVDBENkpVRWJOdF9HSVI0czJZUUdkV2FjVjNvdjQwNnpEbGMzWmVXZXRudzQzQnNoVWFLWXYtTEExc1lyeDh1UGJIZV9fZDVwODNuNFRoQTM3NVVGV0I3VklsM05sMGJuX2gzTkw5a1hBLWVmWVN6YUVJY2JjRy01QlRXNDIzZTBXTmZtcElOM0thSW51bEVxc0w1bVhHOVEwOWNfcWZ6amVZUElQWnFHa1p5M0NSZzE0NDVpTTVXRU4?oc=5": "2026-12-21T21:15:52.570999+00:00"
  },
  "events": [],
  "persona_rescore_v2": true,
