@@ -1,11 +1,11 @@
 {
- "last_run": "2026-12-24T00:31:22.586235+00:00",
+ "last_run": "2026-12-24T11:44:38.378310+00:00",
  "source_report": [
   {
    "name": "MediaGuru",
    "feed": "https://www.mediaguru.cz/rss/",
    "status": "ok",
-   "new": 0
+   "new": 4
   },
   {
    "name": "Médiář",
@@ -35,7 +35,7 @@
    "name": "CzechCrunch",
    "feed": "https://cc.cz/feed/",
    "status": "ok",
-   "new": 0
+   "new": 4
   },
   {
    "name": "Lupa.cz",
@@ -101,7 +101,7 @@
    "name": "Search Engine Journal",
    "feed": "https://www.searchenginejournal.com/feed/",
    "status": "ok",
-   "new": 3
+   "new": 1
   },
   {
    "name": "Search Engine Roundtable",
@@ -142,7 +142,7 @@
   {
    "name": "Pavel Ungr",
    "feed": "https://www.pavelungr.cz/feed/",
-   "status": "ok",
+   "status": "chyba: HTTPSConnectionPool(host='www.pavelungr.cz', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.pavelungr.cz', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "new": 0
   },
   {
@@ -185,7 +185,7 @@
    "name": "PPC Newsfeed",
    "feed": "https://ppcnewsfeed.com/feed/",
    "status": "ok",
-   "new": 0
+   "new": 3
   },
   {
    "name": "Hana Kobzová",
@@ -262,8 +262,8 @@
   {
    "name": "ActiveCampaign blog",
    "feed": "https://www.activecampaign.com/blog/feed",
-   "status": "chyba: empty feed (HTTP 404, text/html)",
-   "new": 0
+   "status": "ok (Google News; přímý feed: chyba: empty feed (HTTP 404, text/html))",
+   "new": 5
   },
   {
    "name": "Social Media Today",
@@ -293,7 +293,7 @@
    "name": "Social Media Examiner",
    "feed": "https://www.socialmediaexaminer.com/feed/",
    "status": "ok",
-   "new": 0
+   "new": 2
   },
   {
    "name": "Meta Newsroom",
@@ -371,7 +371,7 @@
    "name": "HubSpot Marketing Blog",
    "feed": "https://blog.hubspot.com/marketing/rss.xml",
    "status": "ok",
-   "new": 0
+   "new": 2
   },
   {
    "name": "MarTech",
@@ -413,18 +413,6 @@
   "Lupa.cz": "https://www.lupa.cz/rss/clanky-samostatne/"
  },
  "seen": {
-  "https://www.mediaguru.cz/stardance-je-i-po-druhem-odvysilani-jasnym-sobotnim-vitezem": "2026-10-25T09:18:07.167797+00:00",
-  "https://cc.cz/smeje-se-uprostred-vety-a-mluvi-jako-clovek-jack-dorsey-ukazal-hlasovou-ai-ktera-se-ucila-jen-poslouchanim": "2026-10-25T09:18:07.167797+00:00",
-  "https://www.mediaguru.cz/generalni-reditele-ct-a-cro-znovu-varuji-pred-poklesem-financovani": "2026-10-25T09:18:07.167797+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/demand-gen-creative-guidelines-enhance-engagement": "2026-10-25T09:18:07.167797+00:00",
-  "https://www.mediaguru.cz/slovenska-media-posun-dab-a-zmena-v-deniku-pravda": "2026-10-25T09:18:07.167797+00:00",
-  "https://www.mediaguru.cz/znacka-kempinski-otevre-v-lednu-prazsky-hotel-augustine": "2026-10-25T09:18:07.167797+00:00",
-  "https://cc.cz/vybudoval-stamilionovy-byznys-a-k-tomu-delal-pilota-musel-jsem-skoncit-kvuli-casu-i-nudne-rutine-rika": "2026-10-25T09:18:07.167797+00:00",
-  "https://www.mediar.cz/po-18-letech-z-reflexu-odchazi-katerina-kadlecova-jeho-nejdele-pisici-redaktorka": "2026-10-25T09:18:07.167797+00:00",
-  "https://ppcnewsfeed.com/ppc-news/2026-10/demand-gen-cost-adjustment-timeframe-updated": "2026-10-25T09:18:07.167797+00:00",
-  "https://www.mediar.cz/tragedie-liblice-kaderka-ptaci-polsky-hasic-prix-bohemia-radio-zna-nejlepsi-audia-roku": "2026-10-25T09:18:07.167797+00:00",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0NsanRWN0VWaG01SXhQOWRKcUN1X0ZLaHgzdWlleklRMTZaWmp6c2QwQ0NGR3NJQy1VMUwtcHNfRlBUSy1GOU53b0R5YzhSR0RISWl5MG9QU2U3Vk1tOFJWUmxPWk1ydVNvVEpiTU9ZLVhyc0M5VXc1eTBZQ0RVVGRsOVNfQnFJNHlxaXJfTmZ2SHhPd2RtZlo0NVBINVZucHAtY0ozbGRkem8xMWxhZEYxLUM?oc=5": "2026-10-25T09:18:07.167797+00:00",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54aG9MLTR2elBSSHE5WUJDaDJyalZ4d1gtemlRY0FjV2dLR1N6ZWRGS2x0WHFyaEY0TkNRZ0ctcVhLeFFtOXRPSHRWdlJFU3g5R1VKQmJGYw?oc=5": "2026-10-25T09:18:07.167797+00:00",
   "https://cc.cz/foti-svatby-aby-splatil-fotak-patnactilety-fotograf-prirody-boduje-na-instagramu": "2026-10-25T14:28:46.558748+00:00",
   "https://ppcnewsfeed.com/ppc-news/2026-10/child-safety-policy-redesign-begins-january-2027": "2026-10-25T14:28:46.558748+00:00",
   "https://cc.cz/papirnictvi-musela-zavrit-pak-ho-s-partnerem-obnovila-dnes-prodavaji-inkousty-i-pera-za-desitky-tisic": "2026-10-25T14:28:46.558748+00:00",
@@ -4992,7 +4980,28 @@
   "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1a0g5eUNUNWk5US1FUmM0Y3JiNTlLaTBqQnBQdHZWcGF5QlVBVjRpb1ZqWDJnOVhFdHZKY3J2OU5NOHNsM2xLeVk0NUgzU3FzQlFidEVuTXMwb2hpWktOc3JWQmdsWjZGMjRBNXNVa0ZWaWpGc19iNDJvRXI3UQ?oc=5": "2026-12-23T19:12:12.453048+00:00",
   "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877": "2026-12-24T00:31:22.586235+00:00",
   "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654": "2026-12-24T00:31:22.586235+00:00",
-  "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034": "2026-12-24T00:31:22.586235+00:00"
+  "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034": "2026-12-24T00:31:22.586235+00:00",
+  "https://cc.cz/zakladatel-vyhlaseneho-cafefinu-poprve-prodava-svou-kavarnu-z-letne-miri-do-karlina-i-vysocan": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.socialmediaexaminer.com/the-new-linkedin-getting-seen-building-trust-and-turning-attention-into-business": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news": "2026-12-24T11:44:38.378310+00:00",
+  "https://cc.cz/j-k-rowlingova-nenapsala-jenom-harryho-pottera-jeji-detektivku-si-pustite-i-jako-ryze-britsky-serial": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.mediaguru.cz/lidl-poprve-podekuje-zamestnancum-vanocni-kampani-v-televizi": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.mediaguru.cz/pohadka-andel-pane-vyhrala-pred-stedrym-dnem": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.mediaguru.cz/oneplay-sestavilo-vyrocni-prehledy-obdobu-spotify-wrapped-a-dalsich": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.mediaguru.cz/tistena-vanocni-reklama-si-vede-lepe-nez-digitalni-v-zapamatovatelnosti-i-duvere": "2026-12-24T11:44:38.378310+00:00",
+  "https://ppcnewsfeed.com/ppc-news/2026-12/dark-mode-now-available-in-google-ads-interface": "2026-12-24T11:44:38.378310+00:00",
+  "https://cc.cz/evropska-ai-hvezda-nema-penize-na-datacentrum-pro-anthropic-potrebuje-stovky-miliard-navic-se-ji-zritila-stavba": "2026-12-24T11:44:38.378310+00:00",
+  "https://cc.cz/ajtak-z-brna-se-prestehoval-do-romske-osady-a-zacal-tam-pomahat-diky-ai-muze-odejit-z-it-a-delat-to-naplno": "2026-12-24T11:44:38.378310+00:00",
+  "https://ppcnewsfeed.com/ppc-news/2026-12/smart-bidding-learning-can-now-last-7-days-2": "2026-12-24T11:44:38.378310+00:00",
+  "https://ppcnewsfeed.com/ppc-news/2026-12/creative-drop-3-multi-format-ads-for-2027": "2026-12-24T11:44:38.378310+00:00",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaGI3MmRlRDZ1UFg2ZEpMUDFHYXRLZnJpSi1DazR4U2FPREJzZ01EMHdTQVdPNk9zMHNXa2o1eVJUb3RwZXh0Q3ZCaVBXVy1iaEt1UG1ySG5OYVJhU1pvUVd6MVJlN0Z3ZVpmRGpSRXI2S21FdXc0ZmhIV1BWTmMtdkR3a0M?oc=5": "2026-12-24T11:44:38.378310+00:00",
+  "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi": "2026-12-24T11:44:38.378310+00:00",
+  "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows": "2026-12-24T11:44:38.378310+00:00",
+  "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887": "2026-12-24T11:44:38.378310+00:00",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oUHpXY2o4ZklZUmNraWtZMkhNU3lIY01maTd1V1pVSVZmS3lucE1hYjJuU0pYZ1o3ajZ0UTh0cFNVT1ZSMzE3RWFHdVhoVVhBNk4zdXozcmxSVXFlS3EzZ045QkdhcjNRMDZRUE5QYkFHLTlzVFlWcVln?oc=5": "2026-12-24T11:44:38.378310+00:00",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NTExZaUdiTjJrVUsycDJJb3NBWGtHdUhZd3JhU052RDlRUVRIOEQ0SFdEN09ITDNpcXZwTEI1OWx5WGNsaFhKWVo0b2RzbDZBLUxoanlsOGM3Y3ZxOVN6anN6Uk1Bc2pLa2w5TjdYdw?oc=5": "2026-12-24T11:44:38.378310+00:00",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IeHcxc1ZIeWFuU2Q2SWdlVldDNWx5MV9iX0d4V1lrb1lPV1pkWl8yenNUN3ZqY1kteTVuQXBFQmhVdURnREZTSkp6YXdoNllQanNGVHZQY01oaEV4V3c5X0ViVHR3N0h4QUs2NkEwNlJiR1FHS1E4?oc=5": "2026-12-24T11:44:38.378310+00:00",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnUU9Lc2I5X1EtQWZuWG1yQWZ0Z3J5QU5oUmFzMktEU2VQVWt6MlN5TnhPUUhacHRwaV8zeHRlU0hhdGFQYTdBeUZJRlRQc3F6TG5YczB4c0FfYVZ2SS1ucWgyeVp4RTZ1X3NpTkZUdlNKREU?oc=5": "2026-12-24T11:44:38.378310+00:00"
  },
  "events": [],
  "persona_rescore_v2": true,
